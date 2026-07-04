@@ -1,0 +1,4 @@
+controller/ControlaBug.class
+view/TelaBug.class
+com/mycompany/rastreiobug/RastreioBug.class
+model/Bug.class
